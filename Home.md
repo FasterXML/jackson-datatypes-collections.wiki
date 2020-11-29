@@ -52,5 +52,3 @@ Snapshots can be found from Sonatype Maven Snapshot repository:
   <url>https://oss.sonatype.org/content/repositories/snapshots</url>
 </snapshotRepository>
 ```
-
-
