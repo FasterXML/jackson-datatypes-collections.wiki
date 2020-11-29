@@ -8,6 +8,11 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
+* 2.12
+    * [Eclipse-collections](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/eclipse-collections/2.12)
+    * [Guava](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/guava/2.12)
+    * [HPPC](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/hppc/2.12/)
+    * [PCollections](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/pcollections/2.12/)
 * 2.11
     * [Eclipse-collections](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/eclipse-collections/2.11)
     * [Guava](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/guava/2.11)
@@ -34,5 +39,17 @@ Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
     * `jackson-datatype-pcollections`
 
 New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]], from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
+
+### Snapshots
+
+Snapshots can be found from Sonatype Maven Snapshot repository:
+
+```xml
+<snapshotRepository>
+  <id>sonatype-nexus-snapshots</id>
+  <name>Sonatype Nexus Snapshots</name>
+  <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+</snapshotRepository>
+```
 
 
