@@ -8,25 +8,24 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
+* 2.13
+    * [Eclipse-collections](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/eclipse-collections/2.13)
+    * [Guava](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/guava/2.13)
+    * [HPPC](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/hppc/2.13/)
+    * [PCollections](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/pcollections/2.13/)
 * 2.12
-    * [Eclipse-collections](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/eclipse-collections/2.12)
-    * [Guava](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/guava/2.12)
-    * [HPPC](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/hppc/2.12/)
-    * [PCollections](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/pcollections/2.12/)
+    * [Eclipse-collections](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/eclipse-collections/2.12)
+    * [Guava](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/guava/2.12)
+    * [HPPC](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/hppc/2.12/)
+    * [PCollections](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/pcollections/2.12/)
 * 2.11
-    * [Eclipse-collections](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/eclipse-collections/2.11)
-    * [Guava](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/guava/2.11)
-    * [HPPC](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/hppc/2.11/)
-    * [PCollections](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/pcollections/2.11/)
-* 2.10
-    * [Eclipse-collections](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/eclipse-collections/2.10)
-    * [Guava](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/guava/2.10)
-    * [HPPC](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/hppc/2.10/)
-    * [PCollections](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/pcollections/2.10/)
-* 2.9
-    * [Guava](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/guava/2.9/)
-    * [HPPC](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/hppc/2.9/)
-    * [PCollections](http://FasterXML.github.com/jackson-datatypes-collections/javadoc/pcollections/2.9/)
+    * [Eclipse-collections](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/eclipse-collections/2.11)
+    * [Guava](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/guava/2.11)
+    * [HPPC](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/hppc/2.11/)
+    * [PCollections](http://FasterXML.github.iojackson-datatypes-collections/javadoc/pcollections/2.11/)
+* Older
+    * 2.10 [Eclipse-collections](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/eclipse-collections/2.10) | [Guava](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/guava/2.10) | [HPPC](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/hppc/2.10/) | [PCollections](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/pcollections/2.10/)
+    * 2.9 [Guava](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/guava/2.9/) | [HPPC](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/hppc/2.9/) | [PCollections](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/pcollections/2.9/)
 
 ## Artifacts
 
