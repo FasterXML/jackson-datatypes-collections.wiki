@@ -8,6 +8,11 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
+* 2.14
+    * [Eclipse-collections](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/eclipse-collections/2.14)
+    * [Guava](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/guava/2.14)
+    * [HPPC](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/hppc/2.14/)
+    * [PCollections](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/pcollections/2.14/)
 * 2.13
     * [Eclipse-collections](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/eclipse-collections/2.13)
     * [Guava](http://FasterXML.github.io/jackson-datatypes-collections/javadoc/guava/2.13)
